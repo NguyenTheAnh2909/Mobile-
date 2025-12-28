@@ -7,11 +7,11 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:pht_04/auth/auth_screen.dart';
+import 'package:pht_04/main.dart';
 
 void main() {
   testWidgets('App shows title text', (WidgetTester tester) async {
-    await tester.pumpWidget(const AuthScreen());
+    await tester.pumpWidget(const MotionTracker());
     await tester.pumpAndSettle();
 
     expect(find.text('Reading Station'), findsOneWidget);
